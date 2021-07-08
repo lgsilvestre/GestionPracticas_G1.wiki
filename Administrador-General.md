@@ -35,3 +35,15 @@ También puedes exportar estas tablas en tres distintos formatos.
 
 
 Permite -mediante un archivo de Microsoft Excel-, importar alumnos y sus datos hacia el sistema.
+
+
+## Crear cuentas
+
+
+![](https://i.imgur.com/NBZSYAe.png)
+
+
+Puedes crear tres usuarios:
+1. Estudiante
+2. Encargado de carrera
+3. Administrador general
