@@ -54,4 +54,17 @@ Puedes crear tres usuarios:
 
 Para crear una cuenta, debes rellenar los campos respeectivos y hacer click en el botón _crear cuenta_.
 
+
 ## Gestionar carreras
+
+
+![](https://i.imgur.com/rn2oD4e.png)
+
+
+En esta sección, usted podrá crear, gestionar y eliminar carreras.
+
+
+![](https://i.imgur.com/cQFpYM9.png)
+
+
+Al seleccionar una carrera, podrás asignar a un encargado de carrera, así como gestionar los planes de tal carrera.
