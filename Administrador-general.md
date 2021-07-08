@@ -77,3 +77,12 @@ Al seleccionar una carrera, podrás asignar a un encargado de carrera, así como
 
 
 Aquí podrás gestionar tanto archivos informativos como fomularios, requisitos para una postulación de práctica.
+
+
+## Gestión de fechas importantes
+
+
+![](https://i.imgur.com/bWjlwkU.png)
+
+
+Esta sección permite gestionar las fechas las cuales los alumnos deben conocer para su proceso de práctica.
