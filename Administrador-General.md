@@ -1,0 +1,37 @@
+Si eres un **administrador general**, tu pantalla de inicio será la siguiente:
+
+
+![](https://i.imgur.com/zbujWmT.png)
+
+
+Esta pantalla muestra un resumen de solicitudes de prácticas mediante gráfico de barras y prácticas en curso en un gráfico de pie.
+
+
+![](https://i.imgur.com/yfKfWjj.png)
+
+
+## Visualizar prácticas
+
+
+![](https://i.imgur.com/pGVfZmF.png)
+
+
+Existen tres opciones de visualización:
+1. Solicitudes de prácticas
+2. Inscripciones de prácticas
+3. Prácticas en curso
+
+
+En cada uno de estas opciones, podrás ver una tabla que lista los alumnos junto con sus respectivas opciones.
+
+
+También puedes exportar estas tablas en tres distintos formatos.
+
+
+## Importar alumnos
+
+
+![](https://i.imgur.com/RYjM8tB.png)
+
+
+Permite -mediante un archivo de Microsoft Excel-, importar alumnos y sus datos hacia el sistema.
