@@ -50,3 +50,6 @@ Puedes crear tres usuarios:
 
 
 ![](https://i.imgur.com/iNpqe2a.png)
+
+
+Para crear una cuenta, debes rellenar los campos respeectivos y hacer click en el botón _crear cuenta_.
