@@ -47,3 +47,6 @@ Puedes crear tres usuarios:
 1. Estudiante
 2. Encargado de carrera
 3. Administrador general
+
+
+![](https://i.imgur.com/iNpqe2a.png)
