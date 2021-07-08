@@ -68,3 +68,12 @@ En esta sección, usted podrá crear, gestionar y eliminar carreras.
 
 
 Al seleccionar una carrera, podrás asignar a un encargado de carrera, así como gestionar los planes de tal carrera.
+
+
+## Gestionar archivos generales
+
+
+![](https://i.imgur.com/yOg3N0Y.png)
+
+
+Aquí podrás gestionar tanto archivos informativos como fomularios, requisitos para una postulación de práctica.
