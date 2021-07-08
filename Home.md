@@ -1,8 +1,6 @@
 ![](https://i.imgur.com/AZxAvPI.png)
 
-
 ***
-
 
 # ¡Bienvenido a la Wiki del Sistema de Gestión de Prácticas de la Universidad de Talca!
 
