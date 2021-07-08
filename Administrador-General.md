@@ -53,3 +53,5 @@ Puedes crear tres usuarios:
 
 
 Para crear una cuenta, debes rellenar los campos respeectivos y hacer click en el botón _crear cuenta_.
+
+## Gestionar carreras
